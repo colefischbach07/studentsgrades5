@@ -1,0 +1,5 @@
+Ariana 95 88 92
+Bob 70 65 80
+Cole 85 82 89
+David 55 60 58
+Francisco 72 75 70
